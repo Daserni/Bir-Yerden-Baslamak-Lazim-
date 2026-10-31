@@ -7,22 +7,36 @@ public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance;
 
+    [Header("UI Elemanları")]
     [SerializeField] GameObject panel;
-    [SerializeField] TMP_Text nameText, bodyText;
-    [SerializeField] Image portraitImage;
-    [SerializeField] Button[] choiceButtons;   // 3-4 tane, çocuklarında TMP_Text
+    [SerializeField] TMP_Text bodyText;
+    [SerializeField] GameObject continuePrompt; // Sağ/Sol alttaki "E" tuşu ikonu/yazısı
+    [SerializeField] Transform choiceContainer;  // Vertical Layout Group olan kapsayıcı
+    [SerializeField] Button[] choiceButtons;    // Seçenek butonları
     [SerializeField] float charDelay = 0.03f;
 
     public bool IsOpen { get; private set; }
 
-    DialogueSet current; string npcId; int index; bool typing; Coroutine routine;
+    DialogueSet current;
+    string npcId;
+    int index;
+    bool typing;
+    Coroutine routine;
 
-    void Awake() { Instance = this; panel.SetActive(false); HideChoices(); }
+    void Awake()
+    {
+        Instance = this;
+        if (panel != null) panel.SetActive(false);
+        HideChoices();
+        if (continuePrompt != null) continuePrompt.SetActive(false);
+    }
 
     public void Play(DialogueSet set, string id)
     {
-        current = set; npcId = id; IsOpen = true;
-        panel.SetActive(true);
+        current = set;
+        npcId = id;
+        IsOpen = true;
+        if (panel != null) panel.SetActive(true);
         Show(0);
     }
 
@@ -31,10 +45,14 @@ public class DialogueManager : MonoBehaviour
         if (i < 0 || i >= current.nodes.Length) { Close(); return; }
         index = i;
         var n = current.nodes[i];
-        nameText.text = n.speaker;
-        portraitImage.sprite = n.portrait;
-        portraitImage.enabled = n.portrait != null;
+
+        // Yeni metin başlarken stili sıfırla (normal metin)
+        bodyText.fontStyle = FontStyles.Normal;
+        bodyText.color = Color.white; // Veya UI fontunun varsayılan rengi
+
         HideChoices();
+        if (continuePrompt != null) continuePrompt.SetActive(false);
+
         routine = StartCoroutine(Type(n));
     }
 
@@ -43,12 +61,17 @@ public class DialogueManager : MonoBehaviour
         typing = true;
         bodyText.text = n.text;
         bodyText.maxVisibleCharacters = 0;
+
         for (int i = 0; i < n.text.Length; i++)
         {
             bodyText.maxVisibleCharacters = i + 1;
-            if (i % 2 == 0 && !char.IsWhiteSpace(n.text[i])) SoundManager.Instance.Play("blip", 0.1f);
+            if (i % 2 == 0 && !char.IsWhiteSpace(n.text[i]))
+            {
+                if (SoundManager.Instance != null) SoundManager.Instance.Play("blip", 0.1f);
+            }
             yield return new WaitForSecondsRealtime(charDelay);
         }
+
         Finish(n);
     }
 
@@ -56,16 +79,41 @@ public class DialogueManager : MonoBehaviour
     {
         typing = false;
         bodyText.maxVisibleCharacters = int.MaxValue;
-        if (n.choices != null && n.choices.Length > 0) ShowChoices(n.choices);
+
+        // Eğer bu adımda seçenek varsa
+        if (n.choices != null && n.choices.Length > 0)
+        {
+            // Üstteki metni italik ve hafif gri/soluk yap
+            bodyText.fontStyle = FontStyles.Italic;
+            bodyText.color = new Color(0.8f, 0.8f, 0.8f, 0.8f);
+
+            if (continuePrompt != null) continuePrompt.SetActive(false);
+            ShowChoices(n.choices);
+        }
+        else
+        {
+            // Seçenek yoksa "E" tuşu ikonunu/yazısını göster
+            if (continuePrompt != null) continuePrompt.SetActive(true);
+        }
     }
 
-    // Interact tuşuna basılınca PlayerInteractor bunu çağırır
+    // PlayerInteractor (E tuşu) bunu çağırır
     public void Advance()
     {
         if (!IsOpen) return;
         var n = current.nodes[index];
-        if (typing) { StopCoroutine(routine); Finish(n); return; }
-        if (n.choices != null && n.choices.Length > 0) return; // seçim bekleniyor
+
+        // Yazı yazılıyorsa anında tamamla
+        if (typing)
+        {
+            StopCoroutine(routine);
+            Finish(n);
+            return;
+        }
+
+        // Seçenek bekleniyorsa E tuşuyla bir sonraki adıma geçme
+        if (n.choices != null && n.choices.Length > 0) return;
+
         Show(index + 1);
     }
 
@@ -75,9 +123,13 @@ public class DialogueManager : MonoBehaviour
         {
             bool active = i < cs.Length;
             choiceButtons[i].gameObject.SetActive(active);
+
             if (!active) continue;
+
             var c = cs[i];
-            choiceButtons[i].GetComponentInChildren<TMP_Text>().text = c.text;
+            var btnText = choiceButtons[i].GetComponentInChildren<TMP_Text>();
+            if (btnText != null) btnText.text = c.text;
+
             choiceButtons[i].onClick.RemoveAllListeners();
             choiceButtons[i].onClick.AddListener(() => Pick(c));
         }
@@ -89,12 +141,19 @@ public class DialogueManager : MonoBehaviour
         Show(c.nextIndex);
     }
 
-    void HideChoices() { foreach (var b in choiceButtons) b.gameObject.SetActive(false); }
+    void HideChoices()
+    {
+        foreach (var b in choiceButtons)
+        {
+            if (b != null) b.gameObject.SetActive(false);
+        }
+    }
 
     void Close()
     {
         IsOpen = false;
-        panel.SetActive(false);
-        GameState.Set("talked_" + npcId, 1);   // "tekrar konuşma" setleri bunu koşul yapar
+        if (panel != null) panel.SetActive(false);
+        if (continuePrompt != null) continuePrompt.SetActive(false);
+        GameState.Set("talked_" + npcId, 1);
     }
 }
