@@ -21,6 +21,7 @@ public class DialogueManager : MonoBehaviour
     string npcId;
     int index;
     bool typing;
+    Color originalTextColor;
     Coroutine routine;
 
     void Awake()
@@ -29,6 +30,10 @@ public class DialogueManager : MonoBehaviour
         if (panel != null) panel.SetActive(false);
         HideChoices();
         if (continuePrompt != null) continuePrompt.SetActive(false);
+        if (bodyText != null)
+        {
+            originalTextColor = bodyText.color; // Mavi rengi aklında tutar
+        }
     }
 
     public void Play(DialogueSet set, string id)
@@ -48,7 +53,7 @@ public class DialogueManager : MonoBehaviour
 
         // Yeni metin başlarken stili sıfırla (normal metin)
         bodyText.fontStyle = FontStyles.Normal;
-        bodyText.color = Color.white; // Veya UI fontunun varsayılan rengi
+        bodyText.color = originalTextColor; // Veya UI fontunun varsayılan rengi
 
         HideChoices();
         if (continuePrompt != null) continuePrompt.SetActive(false);
@@ -85,7 +90,7 @@ public class DialogueManager : MonoBehaviour
         {
             // Üstteki metni italik ve hafif gri/soluk yap
             bodyText.fontStyle = FontStyles.Italic;
-            bodyText.color = new Color(0.8f, 0.8f, 0.8f, 0.8f);
+            bodyText.color = new Color(originalTextColor.r, originalTextColor.g, originalTextColor.b, 0.6f);
 
             if (continuePrompt != null) continuePrompt.SetActive(false);
             ShowChoices(n.choices);
@@ -138,6 +143,7 @@ public class DialogueManager : MonoBehaviour
     void Pick(Choice c)
     {
         if (!string.IsNullOrEmpty(c.setKey)) GameState.Set(c.setKey, c.setValue);
+        if (c.nextIndex < 0) Close();
         Show(c.nextIndex);
     }
 

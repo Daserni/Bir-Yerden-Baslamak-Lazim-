@@ -1,29 +1,40 @@
 using System;
 using UnityEngine;
 
-[Serializable]
-public class Choice
+[System.Serializable]
+public struct Choice
 {
+    [Tooltip("Butonda görünecek yazı")]
     public string text;
-    public int nextIndex = -1;   // -1 = diyalog biter
-    public string setKey;        // boşsa bir şey yazmaz
-    public int setValue = 1;
+
+    [Tooltip("Tıklanınca hangi düğüme gideceği (Bitiş için -1)")]
+    public int nextIndex;
+
+    [Tooltip("GameState'e yazılacak durum (İsteğe bağlı)")]
+    public string setKey;
+
+    [Tooltip("GameState'e yazılacak değer")]
+    public int setValue;
 }
 
-[Serializable]
+[System.Serializable]
 public class DialogueNode
 {
-    public string speaker;
-    public Sprite portrait;
-    [TextArea(2, 5)] public string text;
-    public Choice[] choices;     // boşsa tuşla bir sonrakine geçer
+    [TextArea(2, 5)]
+    public string text;
+    public Choice[] choices;
 }
 
-[Serializable]
+[System.Serializable]
 public class DialogueSet
 {
-    public string requiredKey;   // boşsa koşulsuz
-    public int minValue = 1;
+    [Tooltip("Diyalogun tetiklenmesi için gereken şart (Örn: trash_collected)")]
+    public string requiredKey;
+    public int minValue;
     public DialogueNode[] nodes;
-    public bool IsMet() => string.IsNullOrEmpty(requiredKey) || GameState.Get(requiredKey) >= minValue;
+    public bool IsMet()
+    {
+        if (string.IsNullOrEmpty(requiredKey)) return true; // Şart yoksa her zaman çalışır
+        return GameState.Get(requiredKey) >= minValue;
+    }
 }

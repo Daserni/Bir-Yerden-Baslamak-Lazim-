@@ -41,6 +41,18 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Ground
+    uniqueID: 2494830929
+    locked: 0
+  - name: WalkOn
+    uniqueID: 2195454195
+    locked: 0
+  - name: World
+    uniqueID: 1871652867
+    locked: 0
+  - name: WalkBehind
+    uniqueID: 1285247561
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
