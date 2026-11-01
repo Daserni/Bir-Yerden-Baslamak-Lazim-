@@ -351,6 +351,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -408,7 +409,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 4.178154, y: 3.947064}
+  m_Offset: {x: 3.4493232, y: 3.947064}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -418,7 +419,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 11.339611, y: 8.882514}
+  m_Size: {x: 9.881949, y: 8.882514}
   m_EdgeRadius: 0
 --- !u!1 &147196833
 GameObject:
@@ -818,6 +819,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -1198,6 +1200,8 @@ Transform:
   - {fileID: 1196812747}
   - {fileID: 35229205}
   - {fileID: 1600286551}
+  - {fileID: 1664313722}
+  - {fileID: 1142424319}
   - {fileID: 314416121}
   - {fileID: 1989539325}
   - {fileID: 864908945}
@@ -1903,7 +1907,11 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 4920316774336168021
+    - rid: 4920316774336168021
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
@@ -1965,6 +1973,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -3808,6 +3817,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -5977,6 +5987,111 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1139158851}
   m_CullTransparentMesh: 1
+--- !u!1 &1142424318
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1142424319}
+  - component: {fileID: 1142424321}
+  - component: {fileID: 1142424320}
+  m_Layer: 7
+  m_Name: Template (9)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1142424319
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1142424318}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -10.91, y: -4.41, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1142424320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1142424318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  voiceSoundName: mid
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "\xC7\xF6p kutusu"
+      nextIndex: -2
+      choices: []
+    - text: "Ne daha fazlas\u0131 ne daha az\u0131"
+      nextIndex: -1
+      choices: []
+--- !u!61 &1142424321
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1142424318}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.11802077, y: 0.26234913}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.8955817, y: 1.5532646}
+  m_EdgeRadius: 0
 --- !u!1 &1167470129
 GameObject:
   m_ObjectHideFlags: 0
@@ -6208,7 +6323,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1196812747
 Transform:
   m_ObjectHideFlags: 0
@@ -6577,6 +6692,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -7500,7 +7616,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.038147688, y: -0.0870018}
+  m_Offset: {x: 0.18295062, y: -0.10983813}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -7510,7 +7626,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.168633, y: 3.150278}
+  m_Size: {x: 1.4905984, y: 2.921913}
   m_EdgeRadius: 0
 --- !u!50 &1404371835
 Rigidbody2D:
@@ -13564,6 +13680,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -13697,8 +13814,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.00000011920929, y: 0.000000059604645}
-  m_Size: {x: 0.978914, y: 1.9928702}
+  m_Offset: {x: -0.010529122, y: -0.49437416}
+  m_Size: {x: 1.147383, y: 2.0573537}
   m_Direction: 0
 --- !u!50 &1646394198
 Rigidbody2D:
@@ -13924,6 +14041,111 @@ MonoBehaviour:
   - {fileID: 1089727175}
   - {fileID: 13998143}
   charDelay: 0.03
+--- !u!1 &1664313721
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1664313722}
+  - component: {fileID: 1664313724}
+  - component: {fileID: 1664313723}
+  m_Layer: 7
+  m_Name: Template (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1664313722
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1664313721}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.88, y: 2.68, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1664313723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1664313721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  voiceSoundName: mid
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "Geri d\xF6n\xFC\u015F\xFCm kutusu"
+      nextIndex: -2
+      choices: []
+    - text: "Kesinlikle yak\u0131ndan daha da g\xFCzel g\xF6z\xFCk\xFCyor"
+      nextIndex: -1
+      choices: []
+--- !u!61 &1664313724
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1664313721}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.17534566, y: 0.15541697}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.095777, y: 1.767129}
+  m_EdgeRadius: 0
 --- !u!1 &1761614304
 GameObject:
   m_ObjectHideFlags: 0
@@ -15367,6 +15589,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -15868,7 +16091,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.10539198, y: 0.045348644}
+  m_Offset: {x: -0.10539198, y: 0.109917164}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -15878,7 +16101,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.8044024, y: 3.6097593}
+  m_Size: {x: 2.8044024, y: 3.4806223}
   m_EdgeRadius: 0
 --- !u!50 &2099780106
 Rigidbody2D:
