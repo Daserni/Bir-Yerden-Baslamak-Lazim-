@@ -19,6 +19,7 @@ public class DialogueManager : MonoBehaviour
 
     DialogueSet current;
     string npcId;
+    string currentVoiceSound;
     int index;
     bool typing;
     Color originalTextColor;
@@ -36,10 +37,12 @@ public class DialogueManager : MonoBehaviour
         }
     }
 
-    public void Play(DialogueSet set, string id)
+    // Play metodu artık optional (isteğe bağlı) ses ismi parametresi de alıyor
+    public void Play(DialogueSet set, string id, string voiceSoundName = "blip")
     {
         current = set;
         npcId = id;
+        currentVoiceSound = string.IsNullOrEmpty(voiceSoundName) ? "blip" : voiceSoundName;
         IsOpen = true;
         if (panel != null) panel.SetActive(true);
         Show(0);
@@ -66,14 +69,11 @@ public class DialogueManager : MonoBehaviour
         typing = true;
         bodyText.text = n.text;
         bodyText.maxVisibleCharacters = 0;
-
+        if (SoundManager.Instance != null) SoundManager.Instance.Play(currentVoiceSound, 0.1f);
         for (int i = 0; i < n.text.Length; i++)
         {
             bodyText.maxVisibleCharacters = i + 1;
-            if (i % 2 == 0 && !char.IsWhiteSpace(n.text[i]))
-            {
-                if (SoundManager.Instance != null) SoundManager.Instance.Play("blip", 0.1f);
-            }
+            
             yield return new WaitForSecondsRealtime(charDelay);
         }
 
@@ -179,6 +179,8 @@ public class DialogueManager : MonoBehaviour
         CheckAndTriggerEvent("park_good");
         CheckAndTriggerEvent("lake_bad");
         CheckAndTriggerEvent("lake_good");
+        CheckAndTriggerEvent("librarian_bad");  // <-- EĞER KÜTÜPHANECİ VARSA EKLE
+        CheckAndTriggerEvent("librarian_good"); // <-- EĞER KÜTÜPHANECİ VARSA EKLE
     }
 
     // Yardımcı metod (Kod kalabalığını ve hatayı önler)

@@ -2413,6 +2413,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Fountain_Inspect
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -6369,6 +6370,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -7030,7 +7032,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5db8c0d3ca0e71b43ab5961600a7c932, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
-  sounds: []
+  sounds:
+  - name: deep
+    clip: {fileID: 8300000, guid: 595fff037dee7224791e7e6149baf309, type: 3}
+  - name: mid
+    clip: {fileID: 8300000, guid: 3db3fe81d2c13aa4ca2a9430c120d0ce, type: 3}
+  - name: soft
+    clip: {fileID: 8300000, guid: 329f0e97c4a883b438ead1f1692daf7e, type: 3}
+  - name: bcm
+    clip: {fileID: 8300000, guid: 4d8404fc9c9fc0545ba08b7fcf730e20, type: 3}
   sfxSource: {fileID: 1338523656}
   musicSource: {fileID: 1338523655}
 --- !u!1 &1354644525
@@ -7168,7 +7178,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
-  npcId: Tempalte
+  npcId: lib
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -7184,8 +7195,8 @@ MonoBehaviour:
         setValue: 0
       - text: (Umursama)
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: librarian_bad
+        setValue: 1
       - text: Merhaba!
         nextIndex: 2
         setKey: 
@@ -7195,19 +7206,19 @@ MonoBehaviour:
       choices:
       - text: "Geri d\xF6n\xFC\u015F\xFCme atarsan\u0131z daha kolay ay\u0131klarlar da"
         nextIndex: 3
-        setKey: 
-        setValue: 0
+        setKey: librarian_good
+        setValue: 1
       - text: (Umursama)
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: librarian_bad
+        setValue: 1
     - text: Merhaba...
       nextIndex: -1
       choices:
       - text: "Geri d\xF6n\xFC\u015F\xFCme atarsan\u0131z daha kolay ay\u0131klarlar da"
         nextIndex: 3
-        setKey: 
-        setValue: 0
+        setKey: librarian_good
+        setValue: 1
     - text: Tamam
       nextIndex: -1
       choices: []
@@ -7392,6 +7403,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -7403,12 +7415,12 @@ MonoBehaviour:
       choices:
       - text: "Teyze sen mi att\u0131n \xE7\xF6p\xFC yere?"
         nextIndex: 1
-        setKey: 
-        setValue: 0
+        setKey: park_bad
+        setValue: 1
       - text: "Hanfendi siz mi att\u0131n\u0131z acaba \xE7\xF6p\xFC? "
         nextIndex: 2
-        setKey: 
-        setValue: 0
+        setKey: park_good
+        setValue: 1
       - text: "Ablam \xE7\xF6p\xFC yerden alsan ya. "
         nextIndex: 3
         setKey: 
@@ -7452,8 +7464,8 @@ MonoBehaviour:
       choices:
       - text: "\xC7ok sa\u011F olun."
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: park_good
+        setValue: 1
 --- !u!61 &1404371834
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14467,8 +14479,9 @@ GameObject:
   - component: {fileID: 1894615154}
   - component: {fileID: 1894615153}
   - component: {fileID: 1894615152}
+  - component: {fileID: 1894615156}
   m_Layer: 7
-  m_Name: "K\u0131z"
+  m_Name: KIZ
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14502,8 +14515,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: KIZ
-  npcAnimator: {fileID: 0}
-  interactTriggerName: 
+  voiceSoundName: soft
+  npcAnimator: {fileID: 1894615156}
+  interactTriggerName: selfie
   sets:
   - requiredKey: 
     minValue: 0
@@ -14528,8 +14542,8 @@ MonoBehaviour:
       choices:
       - text: "(\xC7ok mu sert yakla\u015Ft\u0131m acaba?)"
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: lake_bad
+        setValue: 1
     - text: "Onu bo\u015Fver de nas\u0131l \xE7\u0131km\u0131\u015F\u0131m ?"
       nextIndex: -2
       choices:
@@ -14553,8 +14567,8 @@ MonoBehaviour:
       choices:
       - text: "(Ke\u015Fke ben demeden atsayd\u0131.)"
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: lake_good
+        setValue: 1
 --- !u!61 &1894615153
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14593,7 +14607,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.625, y: 3.125}
+    oldSize: {x: 2.5, y: 3.25}
     newSize: {x: 0.12, y: 0.13}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -14677,7 +14691,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 3763752930381237044, guid: d110381e39065754dac9fb159b6ec067, type: 3}
+  m_Sprite: {fileID: -1603291472181913768, guid: 6885b9c5bd2c7c8438edb366720c27af, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -14688,6 +14702,28 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &1894615156
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1894615150}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 089bf6e2a5f38d041a322b8a23389e4c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1911220024
 GameObject:
   m_ObjectHideFlags: 0
@@ -14770,6 +14806,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: DAYI
+  voiceSoundName: deep
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -14801,8 +14838,8 @@ MonoBehaviour:
       choices:
       - text: "Kusura bakmay\u0131n sadece \xE7\xF6p sizin mi diye merak ettim"
         nextIndex: 3
-        setKey: 
-        setValue: 0
+        setKey: fountain_bad
+        setValue: 1
       - text: "Ne ba\u011F\u0131r\u0131yon day\u0131 be!"
         nextIndex: 4
         setKey: 
@@ -14819,15 +14856,15 @@ MonoBehaviour:
         setValue: 0
       - text: "\xC7\xF6p diyorum git \u015Furada kutu var ona at."
         nextIndex: 6
-        setKey: 
-        setValue: 0
+        setKey: fountain_good
+        setValue: 1
     - text: "Benim de\u011Fil bir \u015Fey de\u011Fil sanane oluyor o\u011Flum? "
       nextIndex: -2
       choices:
       - text: "Tamam day\u0131 ya ne halin varsa g\xF6r"
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: fountain_bad
+        setValue: 1
     - text: "Tamam tamam at\u0131yorum ya  "
       nextIndex: -1
       choices: []
@@ -14840,8 +14877,8 @@ MonoBehaviour:
         setValue: 0
       - text: "Sana lan bok etmi\u015Fsin her yeri!"
         nextIndex: 9
-        setKey: 
-        setValue: 0
+        setKey: fountain_bad
+        setValue: 1
       - text: "Beyfendi bu \xE7\xF6p\xFC siz mi att\u0131n\u0131z?"
         nextIndex: 2
         setKey: 
@@ -14851,8 +14888,8 @@ MonoBehaviour:
       choices:
       - text: "Geri d\xF6n\xFC\u015F\xFCme at ha! "
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: fountain_good
+        setValue: 1
     - text: 'Sen kime bok diyorsun lan defol! '
       nextIndex: -1
       choices: []
@@ -15745,6 +15782,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
   npcId: Tempalte
+  voiceSoundName: deep
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
@@ -15770,19 +15808,19 @@ MonoBehaviour:
       choices:
       - text: "Pardon ya geri d\xF6n\xFC\u015F\xFCme atabilir misin onu? "
         nextIndex: 6
-        setKey: 
-        setValue: 0
+        setKey: runner_good
+        setValue: 1
       - text: "Atar m\u0131s\u0131n abi?"
         nextIndex: 3
-        setKey: 
-        setValue: 0
+        setKey: runner_good
+        setValue: 1
     - text: "Atay\u0131m tamam da insanlara b\xF6yle yakla\u015Fma ha hep."
       nextIndex: -2
       choices:
       - text: Tamam abi kusura bakma
         nextIndex: -1
-        setKey: 
-        setValue: 0
+        setKey: runner_good
+        setValue: 1
     - text: "\u0130yiyim sa\u011F olas\u0131n \xE7\xF6pten rahats\u0131z oldun galiba."
       nextIndex: -2
       choices: []
@@ -15791,8 +15829,8 @@ MonoBehaviour:
       choices:
       - text: "Evet onu atsan \xE7ok iyi olur ya geri d\xF6n\xFC\u015F\xFCme."
         nextIndex: 6
-        setKey: 
-        setValue: 0
+        setKey: runner_good
+        setValue: 1
     - text: "Tamamd\u0131r hemen at\u0131yorum."
       nextIndex: -1
       choices: []

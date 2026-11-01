@@ -16,7 +16,10 @@ public class SoundManager : MonoBehaviour
         Instance = this;
         foreach (var s in sounds) map[s.name] = s.clip;
     }
-
+    private void Start()
+    {
+        PlayMusic("bcm");
+    }
     public void Play(string name, float pitchVariation = 0f)
     {
         if (!map.TryGetValue(name, out var clip)) { Debug.LogWarning($"Ses yok: {name}"); return; }

@@ -49,58 +49,28 @@ public class SceneEventManager : MonoBehaviour
     {
         switch (eventKey)
         {
-            // BAD DURUMLAR: Çöpler kalır (dokunulmaz)
+            // BAD DURUMLAR: Kararma yok, sadece kötü seçim olarak kaydet
             case "fountain_bad":
-                StartCoroutine(FadeRoutine(() => {
-                    RegisterInteraction(isGood: false);
-                }));
-                break;
-
             case "runner_bad":
-                StartCoroutine(FadeRoutine(() => {
-                    RegisterInteraction(isGood: false);
-                }));
-                break;
-
             case "park_bad":
-                StartCoroutine(FadeRoutine(() => {
-                    RegisterInteraction(isGood: false);
-                }));
-                break;
-
             case "lake_bad":
-                StartCoroutine(FadeRoutine(() => {
-                    RegisterInteraction(isGood: false);
-                }));
+            case "librarian_bad":
+                RegisterInteraction(isGood: false);
                 break;
 
-            // GOOD DURUMLAR: Çöpler temizlenir (kapanır)
+            // GOOD DURUMLAR: Kararma yok, sadece iyi seçim olarak kaydet
             case "fountain_good":
-                StartCoroutine(FadeRoutine(() => {
-                    SetObjectsActive(fountainTrashObjects, false); // Çöpleri temizle
-                    RegisterInteraction(isGood: true);
-                }));
-                break;
-
             case "runner_good":
-                StartCoroutine(FadeRoutine(() => {
-                    SetObjectsActive(runnerTrashObjects, false); // Çöpleri temizle
-                    RegisterInteraction(isGood: true);
-                }));
-                break;
-
             case "park_good":
-                StartCoroutine(FadeRoutine(() => {
-                    SetObjectsActive(parkTrashObjects, false); // Çöpleri temizle
-                    RegisterInteraction(isGood: true);
-                }));
+            case "lake_good":
+            case "librarian_good":
+                RegisterInteraction(isGood: true);
                 break;
 
-            case "lake_good":
-                StartCoroutine(FadeRoutine(() => {
-                    SetObjectsActive(lakeTrashObjects, false); // Çöpleri temizle
-                    RegisterInteraction(isGood: true);
-                }));
+            // Herhangi farklı bir eventKey gelirse varsayılan olarak çalışır
+            default:
+                if (eventKey.EndsWith("_good")) RegisterInteraction(isGood: true);
+                else if (eventKey.EndsWith("_bad")) RegisterInteraction(isGood: false);
                 break;
         }
     }
@@ -110,10 +80,12 @@ public class SceneEventManager : MonoBehaviour
     {
         completedInteractions++;
         if (isGood) goodChoiceCount++;
+        Debug.Log($"[SON KONTROL] Tamamlanan: {completedInteractions}, İyi Seçim: {goodChoiceCount}");
 
         // 4 bölgenin tamamı bittiğinde sonu tetikle
-        if (completedInteractions >= 4)
+        if (completedInteractions > 4)
         {
+            Debug.Log("[SON KONTROL] Bitiş Tetiklendi!");
             CheckEnding();
         }
     }
