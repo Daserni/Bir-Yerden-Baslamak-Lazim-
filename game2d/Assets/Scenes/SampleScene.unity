@@ -305,6 +305,121 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!1 &35229204
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 35229205}
+  - component: {fileID: 35229207}
+  - component: {fileID: 35229206}
+  m_Layer: 7
+  m_Name: Template (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &35229205
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35229204}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.19, y: 5.74, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &35229206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35229204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "G\xF6l. Park\u0131n etraf\u0131na yap\u0131lm\u0131\u015F gibi"
+      nextIndex: -2
+      choices:
+      - text: "suyu i\xE7 "
+        nextIndex: 1
+        setKey: 
+        setValue: 0
+      - text: "suyu i\xE7me "
+        nextIndex: 2
+        setKey: 
+        setValue: 0
+    - text: "tad\u0131 berbat"
+      nextIndex: -1
+      choices: []
+    - text: "tad\u0131 belki \xE7ok iyidi \n"
+      nextIndex: -1
+      choices: []
+--- !u!61 &35229207
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35229204}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 4.178154, y: 3.947064}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 11.339611, y: 8.882514}
+  m_EdgeRadius: 0
 --- !u!1 &147196833
 GameObject:
   m_ObjectHideFlags: 0
@@ -657,6 +772,113 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &314416120
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 314416121}
+  - component: {fileID: 314416123}
+  - component: {fileID: 314416122}
+  m_Layer: 7
+  m_Name: Template (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &314416121
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314416120}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -11.72, y: 7.83, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &314416122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314416120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "Bunun i\xE7in fazla ya\u015Fl\u0131s\u0131n."
+      nextIndex: -1
+      choices: []
+    - text: mehmet
+      nextIndex: -1
+      choices: []
+    - text: ahmet
+      nextIndex: -1
+      choices: []
+--- !u!61 &314416123
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314416120}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.027755022, y: 1.9843392}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.638701, y: 4.9570646}
+  m_EdgeRadius: 0
 --- !u!1 &316738747
 GameObject:
   m_ObjectHideFlags: 0
@@ -974,6 +1196,13 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1196812747}
+  - {fileID: 35229205}
+  - {fileID: 1600286551}
+  - {fileID: 314416121}
+  - {fileID: 1989539325}
+  - {fileID: 864908945}
+  - {fileID: 638278291}
+  - {fileID: 1240473252}
   - {fileID: 1355702745}
   - {fileID: 1404371832}
   - {fileID: 2099780103}
@@ -1162,7 +1391,7 @@ Transform:
   m_GameObject: {fileID: 482872124}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: 0.129, y: 4.93, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1320,7 +1549,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.000003845903, y: 8.20582, z: -10}
+  m_LocalPosition: {x: 0.12899171, y: 8.20582, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1690,6 +1919,113 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &638278290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 638278291}
+  - component: {fileID: 638278293}
+  - component: {fileID: 638278292}
+  m_Layer: 7
+  m_Name: Template (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &638278291
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 638278290}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.77, y: -11.96, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &638278292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 638278290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "Oturman\u0131n s\u0131ras\u0131 de\u011Fil.\n"
+      nextIndex: -1
+      choices: []
+    - text: mehmet
+      nextIndex: -1
+      choices: []
+    - text: ahmet
+      nextIndex: -1
+      choices: []
+--- !u!61 &638278293
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 638278290}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.5492778, y: -0.13806152}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 4.089204, y: 1.7430725}
+  m_EdgeRadius: 0
 --- !u!1 &682730549
 GameObject:
   m_ObjectHideFlags: 0
@@ -2188,7 +2524,7 @@ Transform:
   m_GameObject: {fileID: 766154680}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.23, y: 0.23, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3425,6 +3761,113 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 840138368}
   m_CullTransparentMesh: 1
+--- !u!1 &864908944
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 864908945}
+  - component: {fileID: 864908947}
+  - component: {fileID: 864908946}
+  m_Layer: 7
+  m_Name: Template (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &864908945
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864908944}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -17.95, y: 10.17, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &864908946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864908944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "Bunun i\xE7in fazla ya\u015Fl\u0131s\u0131n."
+      nextIndex: -1
+      choices: []
+    - text: mehmet
+      nextIndex: -1
+      choices: []
+    - text: ahmet
+      nextIndex: -1
+      choices: []
+--- !u!61 &864908947
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 864908944}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.27780056, y: 1.7509632}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.4056835, y: 2.4232788}
+  m_EdgeRadius: 0
 --- !u!1 &867936859
 GameObject:
   m_ObjectHideFlags: 0
@@ -3586,7 +4029,7 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 1.5, y: 2, z: 0}
+  m_ChunkCullingBounds: {x: 1.625, y: 2.1666667, z: 0}
   m_MaxChunkCount: 32
   m_MaxFrameAge: 64
   m_SortOrder: 0
@@ -3891,6 +4334,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: -5, y: 8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 9
+      m_TileSpriteIndex: 9
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: -19, y: 9, z: 0}
     second:
       serializedVersion: 2
@@ -4011,6 +4464,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 4, y: 15, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 10
+      m_TileSpriteIndex: 10
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 18, y: 15, z: 0}
     second:
       serializedVersion: 2
@@ -4061,6 +4524,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: -13, y: 20, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 8
+      m_TileSpriteIndex: 8
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 18, y: 21, z: 0}
     second:
       serializedVersion: 2
@@ -4081,11 +4554,31 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: -6, y: 22, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 7
+      m_TileSpriteIndex: 7
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: -19, y: 24, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 5
       m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -12, y: 24, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 6
+      m_TileSpriteIndex: 6
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -4361,6 +4854,21 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 30
     m_Data: {fileID: 11400000, guid: 4d06ad99026ae4f4ab09349aa00a4733, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: f2d7a0eabb4f8b84dbeb498e957bae17, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 00f67a52952c4b74891b1cebab18a800, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 82d30587ac060a04eb0cd6e228d1a81e, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 8c5e404eda5374b48aaf89937bf2dd8e, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 8f6af0895dc781648bf2942dc26b6164, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 2
@@ -4380,9 +4888,24 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 30
     m_Data: {fileID: 1121290097, guid: 1f351fae44820ca469cb567307845194, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 39265991661749167, guid: 9e3e1ff5a2b742748a13b86ffee6bb96, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: -2968056678177389581, guid: 9cc8bb7c5e5255a4ea01adf9c9e28a2c, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 1157210404692750609, guid: 088a13172a2150e4a8d21006a4e9be19, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: -9075389261490687947, guid: 59425248e911cea4fb85cbc7571f3f75, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 1546320570597978299, guid: 2f5306314a3d6f94fa56a10f3d2313d7, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 74
+    m_RefCount: 79
     m_Data:
       e00: 1
       e01: 0
@@ -4402,7 +4925,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 74
+    m_RefCount: 79
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -4509,6 +5032,78 @@ CompositeCollider2D:
         Y: -57500000
       - X: -20625000
         Y: -57500000
+    - - X: -97500000
+        Y: 242916656
+      - X: -106666672
+        Y: 257916656
+      - X: -132500000
+        Y: 257916656
+      - X: -132500000
+        Y: 243750000
+      - X: -129166672
+        Y: 232083344
+      - X: -97500000
+        Y: 232083344
+    - - X: -40416664
+        Y: 201666656
+      - X: -40416664
+        Y: 232500000
+      - X: -42083332
+        Y: 251666656
+      - X: -63750000
+        Y: 251666656
+      - X: -65416668
+        Y: 249166656
+      - X: -69583336
+        Y: 219166656
+      - X: -69583336
+        Y: 206666656
+      - X: -68750000
+        Y: 206666656
+      - X: -66250000
+        Y: 207500000
+      - X: -65416668
+        Y: 216666656
+      - X: -64791669
+        Y: 217291664
+      - X: -65416668
+        Y: 204166656
+      - X: -67916672
+        Y: 198333344
+      - X: -42916664
+        Y: 198333344
+    - - X: -110000000
+        Y: 190000000
+      - X: -110000000
+        Y: 187500000
+      - X: -108750000
+        Y: 186250000
+      - X: -103750000
+        Y: 186250000
+      - X: -103750000
+        Y: 217500000
+      - X: -125000000
+        Y: 223750000
+      - X: -146250000
+        Y: 223750000
+      - X: -146250000
+        Y: 186250000
+      - X: -118750000
+        Y: 186250000
+    - - X: -138750000
+        Y: 216250000
+      - X: -136250000
+        Y: 215000000
+      - X: -138750000
+        Y: 210000000
+    - - X: 51166668
+        Y: 165000000
+      - X: 38833332
+        Y: 165000000
+      - X: 38833332
+        Y: 145000000
+      - X: 51166668
+        Y: 145000000
     - - X: 31875000
         Y: 158437504
       - X: 31250000
@@ -4565,7 +5160,33 @@ CompositeCollider2D:
         Y: 88437504
       - X: 51875000
         Y: 88437504
-    - - X: -38125000
+    - - X: -50000000
+        Y: 76458336
+      - X: -49583336
+        Y: 77708336
+      - X: -46250000
+        Y: 76875000
+      - X: -42916664
+        Y: 76875000
+      - X: -40833336
+        Y: 79791664
+      - X: -40833336
+        Y: 77291664
+      - X: -40000000
+        Y: 76041664
+      - X: -38333332
+        Y: 76041664
+      - X: -37500000
+        Y: 76875000
+      - X: -37083332
+        Y: 78958336
+      - X: -37083332
+        Y: 91458328
+      - X: -37916664
+        Y: 93958328
+      - X: -38125000
+        Y: 93958328
+      - X: -38125000
         Y: 98437504
       - X: -38750000
         Y: 102187504
@@ -4574,9 +5195,15 @@ CompositeCollider2D:
       - X: -51250000
         Y: 102812496
       - X: -51250000
-        Y: 88437504
-      - X: -38125000
-        Y: 88437504
+        Y: 93958328
+      - X: -52083336
+        Y: 93125000
+      - X: -52916664
+        Y: 90625000
+      - X: -52916664
+        Y: 76041664
+      - X: -50833336
+        Y: 76041664
     - - X: 172187504
         Y: 38750000
       - X: 172187504
@@ -4647,6 +5274,42 @@ CompositeCollider2D:
       - {x: -19.062471, y: -3}
       - {x: -17.937502, y: -3.0000293}
       - {x: -17.937471, y: -5.75}
+    - - {x: -9.75003, y: 23.208334}
+      - {x: -9.750004, y: 24.291672}
+      - {x: -10.666681, y: 25.791666}
+      - {x: -13.25, y: 25.791637}
+      - {x: -13.249999, y: 24.374996}
+      - {x: -12.916647, y: 23.208334}
+    - - {x: -4.29168, y: 19.833334}
+      - {x: -4.0416665, y: 20.166674}
+      - {x: -4.0416665, y: 23.250002}
+      - {x: -4.2083597, y: 25.166666}
+      - {x: -6.375008, y: 25.166655}
+      - {x: -6.5416675, y: 24.91666}
+      - {x: -6.9583335, y: 21.916664}
+      - {x: -6.958304, y: 20.666666}
+      - {x: -6.874996, y: 20.666668}
+      - {x: -6.6249986, y: 20.750017}
+      - {x: -6.5416603, y: 21.666672}
+      - {x: -6.4791713, y: 21.729073}
+      - {x: -6.541669, y: 20.416662}
+      - {x: -6.7916183, y: 19.833334}
+    - - {x: -11.875005, y: 18.625}
+      - {x: -11, y: 18.99995}
+      - {x: -10.999992, y: 18.749992}
+      - {x: -10.874989, y: 18.625}
+      - {x: -10.375, y: 18.625029}
+      - {x: -10.37502, y: 21.750006}
+      - {x: -12.500004, y: 22.375}
+      - {x: -14.625, y: 22.374971}
+      - {x: -14.624971, y: 18.625}
+    - - {x: -13.874924, y: 21.000154}
+      - {x: -13.874952, y: 21.624977}
+      - {x: -13.625013, y: 21.499975}
+    - - {x: 5.1166377, y: 14.5}
+      - {x: 5.1166377, y: 16.5}
+      - {x: 3.8833332, y: 16.499971}
+      - {x: 3.8833625, y: 14.5}
     - - {x: 3.187471, y: 14.843751}
       - {x: 3.1874995, y: 15.843754}
       - {x: 3.125, y: 16.218752}
@@ -4659,28 +5322,44 @@ CompositeCollider2D:
       - {x: -2.8750293, y: 16.28125}
       - {x: -4.125, y: 16.281221}
       - {x: -4.124971, y: 14.843751}
-    - - {x: -9.625011, y: 9.5}
-      - {x: -9.5, y: 9.625011}
-      - {x: -9.50003, y: 11.5}
-      - {x: -13.5, y: 11.49997}
-      - {x: -13.499971, y: 9.5}
     - - {x: 11.374989, y: 9.5}
       - {x: 11.5, y: 9.625011}
       - {x: 11.49997, y: 11.5}
       - {x: 7.5, y: 11.49997}
       - {x: 7.5000296, y: 9.5}
+    - - {x: -9.625011, y: 9.5}
+      - {x: -9.5, y: 9.625011}
+      - {x: -9.50003, y: 11.5}
+      - {x: -13.5, y: 11.49997}
+      - {x: -13.499971, y: 9.5}
     - - {x: 5.187471, y: 8.843751}
       - {x: 5.1874995, y: 9.843753}
       - {x: 5.125, y: 10.218752}
       - {x: 5.124971, y: 10.28125}
       - {x: 3.875, y: 10.28122}
       - {x: 3.8750293, y: 8.843751}
-    - - {x: -3.8125293, y: 8.843751}
+    - - {x: -5.0833397, y: 7.6041665}
+      - {x: -4.9999967, y: 7.645844}
+      - {x: -4.9583077, y: 7.7708273}
+      - {x: -4.624997, y: 7.6875}
+      - {x: -4.2916584, y: 7.6875114}
+      - {x: -4.0833335, y: 7.9790463}
+      - {x: -4.083329, y: 7.7291603}
+      - {x: -3.9999857, y: 7.6041665}
+      - {x: -3.8333256, y: 7.6041746}
+      - {x: -3.7499983, y: 7.687507}
+      - {x: -3.7083333, y: 7.895836}
+      - {x: -3.7083344, y: 9.145837}
+      - {x: -3.7916865, y: 9.395833}
+      - {x: -3.8125, y: 9.395863}
       - {x: -3.8125005, y: 9.843753}
       - {x: -3.875, y: 10.218752}
       - {x: -3.8750293, y: 10.28125}
       - {x: -5.125, y: 10.28122}
-      - {x: -5.124971, y: 8.843751}
+      - {x: -5.1250076, y: 9.395825}
+      - {x: -5.2083354, y: 9.312494}
+      - {x: -5.2916665, y: 9.062496}
+      - {x: -5.2916374, y: 7.6041665}
     - - {x: 16.968737, y: 3.5}
       - {x: 17.21875, y: 3.875008}
       - {x: 17.218721, y: 7.5}
@@ -5850,6 +6529,113 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1199273783}
   m_CullTransparentMesh: 1
+--- !u!1 &1240473251
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1240473252}
+  - component: {fileID: 1240473254}
+  - component: {fileID: 1240473253}
+  m_Layer: 7
+  m_Name: Template (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1240473252
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1240473251}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 8.4, y: -7.83, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1240473253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1240473251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "Oturman\u0131n s\u0131ras\u0131 hi\xE7 de\u011Fil.\n"
+      nextIndex: -1
+      choices: []
+    - text: mehmet
+      nextIndex: -1
+      choices: []
+    - text: ahmet
+      nextIndex: -1
+      choices: []
+--- !u!61 &1240473254
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1240473251}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.8342781, y: 0.8950629}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.5242043, y: 3.8093214}
+  m_EdgeRadius: 0
 --- !u!1 &1282183665
 GameObject:
   m_ObjectHideFlags: 0
@@ -6349,7 +7135,7 @@ GameObject:
   - component: {fileID: 1355702747}
   - component: {fileID: 1355702746}
   m_Layer: 7
-  m_Name: Template (1)
+  m_Name: Abla
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7082,7 +7868,7 @@ Transform:
   m_GameObject: {fileID: 1528510108}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.07, y: -0.7, z: 0}
+  m_LocalPosition: {x: 0.24, y: 0.24, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7114,7 +7900,7 @@ TilemapRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: d36fd68b257a27c4e8fcc6919a667c31, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12720,6 +13506,113 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1600286550
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1600286551}
+  - component: {fileID: 1600286553}
+  - component: {fileID: 1600286552}
+  m_Layer: 7
+  m_Name: Template (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1600286551
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1600286550}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.43, y: -2.15, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1600286552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1600286550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "Oturman\u0131n s\u0131ras\u0131 hem de hi\xE7 de\u011Fil. "
+      nextIndex: -2
+      choices: []
+    - text: "Oradaki bir day\u0131 m\u0131 ?"
+      nextIndex: -1
+      choices: []
+    - text: ahmet
+      nextIndex: -1
+      choices: []
+--- !u!61 &1600286553
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1600286550}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.8333392, y: 0.009196758}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.7959871, y: 1.0067797}
+  m_EdgeRadius: 0
 --- !u!1 &1646394195
 GameObject:
   m_ObjectHideFlags: 0
@@ -12752,8 +13645,8 @@ Transform:
   m_GameObject: {fileID: 1646394195}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.129, y: 4.93, z: 0}
+  m_LocalScale: {x: 1.0207, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -14390,6 +15283,113 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   m_Size: {x: 1.3604333, y: 0.23365635}
+  m_EdgeRadius: 0
+--- !u!1 &1989539324
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1989539325}
+  - component: {fileID: 1989539327}
+  - component: {fileID: 1989539326}
+  m_Layer: 7
+  m_Name: Template (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1989539325
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1989539324}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -18.93, y: 6.68, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474099375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1989539326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1989539324}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcId: Tempalte
+  npcAnimator: {fileID: 0}
+  interactTriggerName: 
+  sets:
+  - requiredKey: 
+    minValue: 0
+    nodes:
+    - text: "Bunun i\xE7in asla yeteri kadar ya\u015Fl\u0131 olmayacaks\u0131n"
+      nextIndex: -1
+      choices: []
+    - text: mehmet
+      nextIndex: -1
+      choices: []
+    - text: ahmet
+      nextIndex: -1
+      choices: []
+--- !u!61 &1989539327
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1989539324}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.20195198, y: 1.2178683}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 4.0077934, y: 3.4241228}
   m_EdgeRadius: 0
 --- !u!1 &2014281068
 GameObject:
