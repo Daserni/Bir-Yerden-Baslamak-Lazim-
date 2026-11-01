@@ -1,7 +1,6 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem; // Input System namespace'i eklendi
 
 public class SceneEventManager : MonoBehaviour
 {
@@ -20,28 +19,12 @@ public class SceneEventManager : MonoBehaviour
     [SerializeField] private string creditsTextContent = "KODLAMA & OYUN TASARIMI\nFatih Şahinoğlu\n\nGÖRSEL & ART\n[Arkadaşının Adı]";
 
     [TextArea(2, 4)]
-    [SerializeField] private string thanksTextContent = "Oynadığınız için teşekkürler!";
+    [SerializeField] private string thanksTextContent = "Oynadığınız için teşekkürler!\nOyun birazdan otomatik kapatılacak...";
 
     private int completedInteractions = 0;
     private int goodChoiceCount = 0;
-    private bool isEndingActive = false;
 
     void Awake() { Instance = this; }
-
-    // Input Action Asset'indeki 'Quit' eylemi tetiklendiğinde otomatik çalışır
-    public void OnQuit(InputValue value)
-    {
-        // Sadece oyun sonu paneli aktifse Tab tuşunun oyundan çıkmasına izin ver
-        if (isEndingActive && value.isPressed)
-        {
-            Debug.Log("Tab tuşuna basıldı, oyundan çıkılıyor...");
-            Application.Quit();
-
-#if UNITY_EDITOR
-            UnityEditor.EditorApplication.isPlaying = false;
-#endif
-        }
-    }
 
     public void HandleEvent(string eventKey)
     {
@@ -83,8 +66,6 @@ public class SceneEventManager : MonoBehaviour
 
     void CheckEnding()
     {
-        isEndingActive = true; // Tab çıkışını aktif et
-
         if (goodChoiceCount >= 3)
         {
             if (goodEndingPanel != null) goodEndingPanel.SetActive(true);
@@ -101,11 +82,24 @@ public class SceneEventManager : MonoBehaviour
     {
         if (targetText == null) yield break;
 
+        // 1. İlk Son Yazısında 2 saniye bekle
         yield return new WaitForSeconds(2.0f);
 
+        // 2. Jenerik / Yapımcıları göster, 3.5 saniye bekle
         targetText.text = creditsTextContent;
         yield return new WaitForSeconds(3.5f);
 
-        targetText.text = thanksTextContent + "\n\n<size=70%>[TAB] Tuşuna Basarak Çıkabilirsiniz</size>";
+        // 3. Teşekkür yazısını göster
+        targetText.text = thanksTextContent;
+
+        // 4. Ekranda 5 saniye bekleyip oyundan direkt at
+        yield return new WaitForSeconds(5.0f);
+
+        Debug.Log("5 saniye doldu, oyundan çıkılıyor...");
+        Application.Quit();
+
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#endif
     }
 }
