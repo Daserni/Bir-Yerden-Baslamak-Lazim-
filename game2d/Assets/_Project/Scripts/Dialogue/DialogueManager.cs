@@ -87,11 +87,7 @@ public class DialogueManager : MonoBehaviour
 
         // Eğer bu adımda seçenek varsa
         if (n.choices != null && n.choices.Length > 0)
-        {
-            // Üstteki metni italik ve hafif gri/soluk yap
-            bodyText.fontStyle = FontStyles.Italic;
-            bodyText.color = new Color(originalTextColor.r, originalTextColor.g, originalTextColor.b, 0.6f);
-
+        { 
             if (continuePrompt != null) continuePrompt.SetActive(false);
             ShowChoices(n.choices);
         }

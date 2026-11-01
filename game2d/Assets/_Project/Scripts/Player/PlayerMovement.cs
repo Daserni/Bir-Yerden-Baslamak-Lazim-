@@ -46,12 +46,33 @@ public class PlayerMovement : MonoBehaviour
         // Unity 6 Rigidbody2D linearVelocity kullanımı
         rb.linearVelocity = moveInput * moveSpeed;
 
+        // Sola / Sağa bakışa göre Sprite Aynalama (Flip X)
+        FlipSprite();
+
         // Animator parametreleri
         if (animator != null)
         {
-            animator.SetFloat("MoveX", moveInput.x);
-            animator.SetFloat("MoveY", moveInput.y);
+            // Hareket varsa hareket yönünü, duruyorsa en son bakılan yönü Animator'a yolla
+            Vector2 animDir = (moveInput != Vector2.zero) ? moveInput : LastDir;
+
+            animator.SetFloat("MoveX", animDir.x);
+            animator.SetFloat("MoveY", animDir.y);
             animator.SetBool("IsMoving", moveInput != Vector2.zero);
+        }
+    }
+
+    // Sola gidiliyorsa karakteri sola aynalar, sağa gidiliyorsa normale döndürür
+    void FlipSprite()
+    {
+        if (moveInput.x < -0.01f)
+        {
+            // Sola giderken X ölçeğini negatif yap
+            transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        }
+        else if (moveInput.x > 0.01f)
+        {
+            // Sağa giderken X ölçeğini pozitif yap
+            transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
         }
     }
 }
