@@ -676,6 +676,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: -5, y: 8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: -5, y: 11, z: 0}
     second:
       serializedVersion: 2
@@ -721,13 +731,19 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 6
     m_Data: {fileID: 11400000, guid: 67ec21d8d78642b448e151f0296150fc, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 8c5e404eda5374b48aaf89937bf2dd8e, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 6
     m_Data: {fileID: 1335649883, guid: 2bf0703fada11174c99d0affa3e29cf1, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: -9075389261490687947, guid: 59425248e911cea4fb85cbc7571f3f75, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 6
+    m_RefCount: 7
     m_Data:
       e00: 1
       e01: 0
@@ -747,7 +763,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 6
+    m_RefCount: 7
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -15813,18 +15829,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a98b05856b06cc44b3dce272eef350f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneEventManager
-  fadeCanvasGroup: {fileID: 1354644529}
-  fadeDuration: 0.8
   goodEndingPanel: {fileID: 1561140202}
   badEndingPanel: {fileID: 1521664875}
   goodEndingText: {fileID: 318305772}
   badEndingText: {fileID: 1791112007}
   creditsTextContent: "KODLAMA & S\u0130STEM M\u0130MAR\u0130S\u0130\r\nFatih \u015Eahino\u011Flu\r\n\r\nSPRITE \xC7\u0130Z\u0130MLER\u0130 & ARAY\xDCZ\r\nFatih \u015Eahino\u011Flu\r\nToprak Dumanl\u0131\r\n\r\nM\xDCZ\u0130K & SES EFEKTLER\u0130\r\nToprak Dumanl\u0131\r\n\r\nKARAKTER TEMPLATE\r\nEris Esra\r\n\r\nTILESET\r\nkhaledpng\r\n\r\nFONT\r\nBoldPixels font (@YukiPixels)"
   thanksTextContent: "OYNADI\u011EINIZ \u0130\xC7\u0130N TE\u015EEKK\xDCRLER!!!"
-  fountainTrashObjects: []
-  runnerTrashObjects: []
-  parkTrashObjects: []
-  lakeTrashObjects: []
 --- !u!1 &2052869615
 GameObject:
   m_ObjectHideFlags: 0
