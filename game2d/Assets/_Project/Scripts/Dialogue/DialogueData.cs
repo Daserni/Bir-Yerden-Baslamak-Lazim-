@@ -22,6 +22,9 @@ public class DialogueNode
 {
     [TextArea(2, 5)]
     public string text;
+
+    [Tooltip("Bu metinden sonra hangi Node'a geçilecek? Diyalog bitecekse -1 yazın. (Varsayılan: -2 ise sıradaki Node'a geçer)")]
+    public int nextIndex = -2;
     public Choice[] choices;
 }
 

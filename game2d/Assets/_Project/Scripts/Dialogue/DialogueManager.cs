@@ -119,7 +119,19 @@ public class DialogueManager : MonoBehaviour
         // Seçenek bekleniyorsa E tuşuyla bir sonraki adıma geçme
         if (n.choices != null && n.choices.Length > 0) return;
 
-        Show(index + 1);
+        // Özel bir yönlendirme (nextIndex) verilmişse ona git
+        if (n.nextIndex == -1)
+        {
+            Close(); // Diyalogu bitir
+        }
+        else if (n.nextIndex >= 0)
+        {
+            Show(n.nextIndex); // Belirtilen Node'a git
+        }
+        else
+        {
+            Show(index + 1); // Varsayılan: Bir sonraki sıradaki Node'a git
+        }
     }
 
     void ShowChoices(Choice[] cs)
@@ -161,5 +173,25 @@ public class DialogueManager : MonoBehaviour
         if (panel != null) panel.SetActive(false);
         if (continuePrompt != null) continuePrompt.SetActive(false);
         GameState.Set("talked_" + npcId, 1);
+
+        // Tetiklenen olayı bul, SceneEventManager'a yolla ve durumu sıfırla ki tekrar tetiklenmesin
+        CheckAndTriggerEvent("fountain_bad");
+        CheckAndTriggerEvent("fountain_good");
+        CheckAndTriggerEvent("runner_bad");
+        CheckAndTriggerEvent("runner_good");
+        CheckAndTriggerEvent("park_bad");
+        CheckAndTriggerEvent("park_good");
+        CheckAndTriggerEvent("lake_bad");
+        CheckAndTriggerEvent("lake_good");
+    }
+
+    // Yardımcı metod (Kod kalabalığını ve hatayı önler)
+    void CheckAndTriggerEvent(string eventKey)
+    {
+        if (GameState.Get(eventKey) == 1)
+        {
+            GameState.Set(eventKey, 0); // Durumu sıfırla
+            SceneEventManager.Instance?.HandleEvent(eventKey);
+        }
     }
 }
