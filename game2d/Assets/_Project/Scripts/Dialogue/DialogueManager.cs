@@ -189,6 +189,7 @@ public class DialogueManager : MonoBehaviour
         if (GameState.Get(eventKey) == 1)
         {
             GameState.Set(eventKey, 0); // Durumu sıfırla
+            GameState.Set(eventKey + "_done", 1); // Belirli durumun hafızada kalması için
             SceneEventManager.Instance?.HandleEvent(eventKey);
         }
     }

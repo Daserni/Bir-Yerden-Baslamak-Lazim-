@@ -1006,7 +1006,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 133}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &318305772
@@ -1056,8 +1056,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 10
-  m_fontSizeBase: 10
+  m_fontSize: 8
+  m_fontSizeBase: 8
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -7315,6 +7315,21 @@ MonoBehaviour:
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
+  - requiredKey: librarian_bad_done
+    minValue: 1
+    nodes:
+    - text: "(Umursamad\u0131n)"
+      nextIndex: -1
+      choices: []
+  - requiredKey: librarian_good_done
+    minValue: 1
+    nodes:
+    - text: "(G\xF6r\xFCn\xFC\u015Fe g\xF6re geri d\xF6n\xFC\u015F\xFCm kutusuna atm\u0131\u015F)"
+      nextIndex: -2
+      choices: []
+    - text: "(Ancak nedensizce \xE7\xF6p kutusuna bak\u0131p overthinkliyor)"
+      nextIndex: -1
+      choices: []
   - requiredKey: 
     minValue: 0
     nodes:
@@ -7534,11 +7549,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
-  npcId: Tempalte
+  npcId: aunt
   voiceSoundName: mid
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
+  - requiredKey: park_bad_done
+    minValue: 1
+    nodes:
+    - text: "Bu ya\u015Fta teyze diyorsun bir de gelip hala konu\u015Fmaya m\u0131 \xE7al\u0131\u015F\u0131yorsun"
+      nextIndex: -2
+      choices: []
+  - requiredKey: park_good_done
+    minValue: 1
+    nodes:
+    - text: "Att\u0131m \xE7\xF6p\xFC uyard\u0131\u011F\u0131n i\xE7in te\u015Fekk\xFCrler"
+      nextIndex: -2
+      choices: []
   - requiredKey: 
     minValue: 0
     nodes:
@@ -14480,7 +14507,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 134}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1791112007
@@ -14530,8 +14557,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 10
-  m_fontSizeBase: 10
+  m_fontSize: 8
+  m_fontSizeBase: 8
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -14757,6 +14784,18 @@ MonoBehaviour:
   npcAnimator: {fileID: 1894615156}
   interactTriggerName: selfie
   sets:
+  - requiredKey: lake_bad_done
+    minValue: 1
+    nodes:
+    - text: "Sen git iyi \xE7\u0131kan k\u0131zlarla konu\u015F ezik"
+      nextIndex: -1
+      choices: []
+  - requiredKey: lake_good_done
+    minValue: 1
+    nodes:
+    - text: "Tekrardan merhaba foto\u011Fraf\u0131 hesab\u0131ma \xE7\xF6p\xFC de geri d\xF6n\xFC\u015F\xFCm kutusuna g\xF6nderdim"
+      nextIndex: -1
+      choices: []
   - requiredKey: 
     minValue: 0
     nodes:
@@ -15048,6 +15087,18 @@ MonoBehaviour:
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
+  - requiredKey: fountain_bad_done
+    minValue: 1
+    nodes:
+    - text: "Git ba\u015Fka yerde sat lan ne sat\u0131yorsan"
+      nextIndex: -1
+      choices: []
+  - requiredKey: fountain_good_done
+    minValue: 1
+    nodes:
+    - text: "Att\u0131m o\u011Flum tamam"
+      nextIndex: -1
+      choices: []
   - requiredKey: 
     minValue: 0
     nodes:
@@ -16014,11 +16065,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d84ea367d445b1a4faddf0b641bdd40a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
-  npcId: Tempalte
+  npcId: bro
   voiceSoundName: deep
   npcAnimator: {fileID: 0}
   interactTriggerName: 
   sets:
+  - requiredKey: talked_bro
+    minValue: 1
+    nodes:
+    - text: "Merak etme geri d\xF6n\xFC\u015F\xFCme att\u0131m"
+      nextIndex: -2
+      choices: []
   - requiredKey: 
     minValue: 0
     nodes:

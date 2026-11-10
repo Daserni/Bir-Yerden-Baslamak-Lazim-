@@ -64,9 +64,7 @@ public class PauseMenu : MonoBehaviour
 
     public void QuitGame()
     {
-        Application.Quit();
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#endif
+        Time.timeScale = 1f; // Oyunu dondurduysak zaman akışını normale döndürmek şart!
+        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
     }
 }

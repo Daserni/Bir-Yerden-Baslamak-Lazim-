@@ -35,7 +35,7 @@ public class SceneEventManager : MonoBehaviour
             case "park_bad":
             case "lake_bad":
             case "librarian_bad":
-                RegisterInteraction(isGood: false);
+                RegisterInteraction(isGood: false, eventKey);
                 break;
 
             case "fountain_good":
@@ -43,37 +43,45 @@ public class SceneEventManager : MonoBehaviour
             case "park_good":
             case "lake_good":
             case "librarian_good":
-                RegisterInteraction(isGood: true);
+                RegisterInteraction(isGood: true, eventKey);
                 break;
 
             default:
-                if (eventKey.EndsWith("_good")) RegisterInteraction(isGood: true);
-                else if (eventKey.EndsWith("_bad")) RegisterInteraction(isGood: false);
+                if (eventKey.EndsWith("_good")) RegisterInteraction(isGood: true, eventKey);
+                else if (eventKey.EndsWith("_bad")) RegisterInteraction(isGood: false, eventKey);
+                else Debug.LogWarning($"<color=yellow>[SceneEventManager]</color> İşlenemeyen Event Key: {eventKey}");
                 break;
         }
     }
 
-    void RegisterInteraction(bool isGood)
+    void RegisterInteraction(bool isGood, string sourceKey = "")
     {
         completedInteractions++;
         if (isGood) goodChoiceCount++;
+        Debug.Log($"<color=green>[SceneEventManager]</color> Etkileşim Sayıldı! Kaynak: <b>{sourceKey}</b> | Toplam Tamamlanan: <b>{completedInteractions}/5</b> | İyi Seçim: <b>{goodChoiceCount}</b>");
 
-        if (completedInteractions >= 4)
+        if (completedInteractions >= 5)
         {
+            Debug.Log("<color=red>[SceneEventManager]</color> 5 etkileşim tamamlandı, CheckEnding() çağrılıyor!");
             CheckEnding();
         }
     }
 
     void CheckEnding()
     {
+        var playerInput = FindFirstObjectByType<UnityEngine.InputSystem.PlayerInput>();
+        if (playerInput != null) playerInput.enabled = false;
+
         if (goodChoiceCount >= 3)
         {
             if (goodEndingPanel != null) goodEndingPanel.SetActive(true);
+            thanksTextContent = thanksTextContent + "\n(İYİ SON)";
             StartCoroutine(AutoEndingSequence(goodEndingText));
         }
         else
         {
             if (badEndingPanel != null) badEndingPanel.SetActive(true);
+            thanksTextContent = thanksTextContent + "\n(KÖTÜ SON)";
             StartCoroutine(AutoEndingSequence(badEndingText));
         }
     }
@@ -89,17 +97,15 @@ public class SceneEventManager : MonoBehaviour
         targetText.text = creditsTextContent;
         yield return new WaitForSeconds(3.5f);
 
-        // 3. Teşekkür yazısını göster
+        // 3. Teşekkür yazısını önce ortala sonra göster
+        targetText.alignment = TextAlignmentOptions.Center;
         targetText.text = thanksTextContent;
 
         // 4. Ekranda 5 saniye bekleyip oyundan direkt at
         yield return new WaitForSeconds(5.0f);
 
-        Debug.Log("5 saniye doldu, oyundan çıkılıyor...");
-        Application.Quit();
+        Debug.Log("5 saniye doldu, Ana Menüye dönülüyor...");
+        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
 
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#endif
     }
 }
