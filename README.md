@@ -2,7 +2,7 @@
 
 [![Unity](https://img.shields.io/badge/Engine-Unity%202D-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Fatih-Sahinoglu/REPO_ADI/releases/latest)
-[![Download](https://img.shields.io/badge/Download-Latest%20Release-success?style=for-the-badge)](https://github.com/Fatih-Sahinoglu/REPO_ADI/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Latest%20Release-success?style=for-the-badge)](https://github.com/Daserni/new-project-/releases)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
 **Bir Yerden Başlamak Lazım**, 48 saatlik COP31 temalı Oyun Hackathonu kapsamında Unity ve C# kullanılarak geliştirilmiş, diyalog tabanlı ve karar odaklı bir 2D macera oyunudur.
