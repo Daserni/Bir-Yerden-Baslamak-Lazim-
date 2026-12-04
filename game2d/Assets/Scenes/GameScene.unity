@@ -7557,7 +7557,7 @@ MonoBehaviour:
   - requiredKey: park_bad_done
     minValue: 1
     nodes:
-    - text: "Bu ya\u015Fta teyze diyorsun bir de gelip hala konu\u015Fmaya m\u0131 \xE7al\u0131\u015F\u0131yorsun"
+    - text: "Defol ye\u011Fenim, tamam?"
       nextIndex: -2
       choices: []
   - requiredKey: park_good_done
@@ -14787,13 +14787,13 @@ MonoBehaviour:
   - requiredKey: lake_bad_done
     minValue: 1
     nodes:
-    - text: "Sen git iyi \xE7\u0131kan k\u0131zlarla konu\u015F ezik"
+    - text: "Sen git iyi \xE7\u0131kan k\u0131zlarla konu\u015F hah!"
       nextIndex: -1
       choices: []
   - requiredKey: lake_good_done
     minValue: 1
     nodes:
-    - text: "Tekrardan merhaba foto\u011Fraf\u0131 hesab\u0131ma \xE7\xF6p\xFC de geri d\xF6n\xFC\u015F\xFCm kutusuna g\xF6nderdim"
+    - text: "Tekrardan merhaba foto\u011Fraf\u0131 hesab\u0131ma~ \xE7\xF6p\xFC de geri d\xF6n\xFC\u015F\xFCm kutusuna g\xF6nderdim~~"
       nextIndex: -1
       choices: []
   - requiredKey: 
